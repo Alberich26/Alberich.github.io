@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Street X - Estructura Completa</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header id="inicio" class="header">
+    <div class="logo-placeholder">STREET <span>X</span></div>
+
+    <nav class="nav">
+        <a href="#inicio">INICIO</a>
+        <a href="#productos">PRODUCTOS</a>
+        <a href="#contacto">CONTACTO</a>
+    </nav>
+
+    <div class="cart-icon-placeholder">
+        <img src="imagenes/icono1.png" alt="Carrito de compras" class="custom-icon">
+    </div>
+</header>
+
+<main>
+
+<section class="hero-slider" id="slider">
+
+    <div class="slide active" data-background="imagenes/imagen1.png">
+        <div class="hero-content-box real-text">
+            <span class="eyebrow">NUEVA COLECCIÓN</span>
+            <h2>ESTILO URBANO SIN LÍMITES</h2>
+            <button class="cta-button-real">VER MÁS</button>
+        </div>
+    </div>
+
+    <div class="slide" data-background="imagenes/imagen2.png">
+        <div class="hero-content-box real-text">
+            <span class="eyebrow">DROP EXCLUSIVO</span>
+            <h2>DOMINA LAS CALLES</h2>
+            <button class="cta-button-real">DESCUBRIR</button>
+        </div>
+    </div>
+
+    <div class="slide" data-background="imagenes/imagen3.png">
+        <div class="hero-content-box real-text">
+            <span class="eyebrow">EDICIÓN LIMITADA</span>
+            <h2>REDEFINIENDO EL OVERSIZE</h2>
+            <button class="cta-button-real">COMPRAR AHORA</button>
+        </div>
+    </div>
+
+    <button class="slider-arrow prev" id="prevBtn">❮</button>
+    <button class="slider-arrow next" id="nextBtn">❯</button>
+
+    <div class="slider-dots" id="dotsContainer">
+        <span class="dot active"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+    </div>
+
+</section>
+
+<div class="section-divider">
+    <span class="line"></span>
+    <h2>PRODUCTOS DESTACADOS</h2>
+    <span class="line"></span>
+</div>
+
+<section id="productos" class="products-grid">
+    <div class="product-card-placeholder"><img src="imagenes/imagen2.png" alt="Producto 1" class="product-img"></div>
+    <div class="product-card-placeholder"><img src="imagenes/imagen3.png" alt="Producto 2" class="product-img"></div>
+    <div class="product-card-placeholder"><img src="imagenes/imagen4.png" alt="Producto 3" class="product-img"></div>
+    <div class="product-card-placeholder"><img src="imagenes/imagen5.png" alt="Producto 4" class="product-img"></div>
+</section>
+
+<section id="productos" class="products-section">
+
+    <div class="section-divider">
+        <span class="line"></span>
+        <h2>NUESTROS PRODUCTOS</h2>
+        <span class="line"></span>
+    </div>
+
+    <div class="products-toolbar">
+        <button class="filter-btn">FILTRAR ▼</button>
+        <button class="filter-btn">ORDENAR POR ▼</button>
+    </div>
+
+    <div class="products-grid">
+
+        <div class="product-card">
+            <img src="imagenes/producto1.jpg" alt="Nike Air Force 1">
+            <h3>Nike Air Force 1</h3>
+            <p>S/ 499.90</p>
+            <button class="cta-button-real">VER MÁS</button>
+        </div>
+
+        <div class="product-card">
+            <img src="imagenes/producto2.jpg" alt="Nike SB Dunk Low">
+            <h3>Nike SB Dunk Low</h3>
+            <p>S/ 299.99</p>
+            <button class="cta-button-real">VER MÁS</button>
+        </div>
+
+        <div class="product-card">
+            <img src="imagenes/producto3.jpg" alt="Hoodie negro">
+            <h3>Hoodie Negro</h3>
+            <p>S/ 65.90</p>
+            <button class="cta-button-real">VER MÁS</button>
+        </div>
+
+        <div class="product-card">
+            <img src="imagenes/producto4.jpg" alt="Converse Chuck Taylor">
+            <h3>Converse Chuck Taylor</h3>
+            <p>S/ 360.99</p>
+            <button class="cta-button-real">VER MÁS</button>
+        </div>
+
+        <div class="product-card">
+            <img src="imagenes/producto5.jpg" alt="Pantalón Y2K Gothic">
+            <h3>Pantalón Y2K Gothic</h3>
+            <p>S/ 459.90</p>
+            <button class="cta-button-real">VER MÁS</button>
+        </div>
+
+        <div class="product-card">
+            <img src="imagenes/producto6.jpg" alt="New Balance 1906R">
+            <h3>New Balance 1906R</h3>
+            <p>S/ 450.80</p>
+            <button class="cta-button-real">VER MÁS</button>
+        </div>
+
+        <div class="product-card">
+            <img src="imagenes/producto7.jpg" alt="Nike Air Max 90">
+            <h3>Nike Air Max 90</h3>
+            <p>S/ 300.90</p>
+            <button class="cta-button-real">VER MÁS</button>
+        </div>
+
+        <div class="product-card">
+            <img src="imagenes/producto8.jpg" alt="Hoodie amarillo">
+            <h3>Hoodie Amarillo</h3>
+            <p>S/ 59.90</p>
+            <button class="cta-button-real">VER MÁS</button>
+        </div>
+
+    </div>
+
+    <div class="products-buttons">
+        <button class="cta-button-real">VER MÁS PRODUCTOS</button>
+
+        <a href="#contacto">
+            <button class="cta-button-real">CONTÁCTANOS</button>
+        </a>
+    </div>
+
+</section>
+
+<section id="contacto" class="contact-section">
+
+    <div class="section-divider">
+        <span class="line"></span>
+        <h2>CONTÁCTANOS</h2>
+        <span class="line"></span>
+    </div>
+
+    <div class="contact-container">
+
+        <form class="contact-form">
+            <input type="text" placeholder="Nombre" required>
+            <input type="email" placeholder="Correo electrónico" required>
+            <input type="text" placeholder="Asunto">
+            <textarea placeholder="Escribe tu mensaje..." required></textarea>
+            <button class="cta-button-real">ENVIAR MENSAJE</button>
+        </form>
+
+        <div class="contact-info">
+            <img src="imagenes/Imagen-contactanos.png" alt="Street X">
+            <h3>Información</h3>
+            <p>📍 Lima, Perú</p>
+            <p>📞 +51 921 500 644</p>
+            <p>📧 streetx.com</p>
+
+            <div class="social-icons">
+                <img src="imagenes/icono2.png" alt="Instagram">
+                <img src="imagenes/icono3.png" alt="TikTok">
+                <img src="imagenes/icono4.png" alt="Facebook">
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+<footer class="footer">
+    <div class="footer-container">
+
+        <div class="footer-column">
+            <h3>STREET.X</h3>
+            <p>Redefiniendo el concepto de moda urbana. Ropa diseñada para quienes marcan sus propias reglas en la calle.</p>
+        </div>
+
+        <div class="footer-column">
+            <h3>ENLACES</h3>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#productos">Productos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h3>SÍGUENOS</h3>
+            <div class="social-icons">
+                <img src="imagenes/icono2.png" alt="Instagram" class="footer-icon">
+                <img src="imagenes/icono3.png" alt="TikTok" class="footer-icon">
+                <img src="imagenes/icono4.png" alt="Facebook" class="footer-icon">
+            </div>
+        </div>
+
+        <div class="footer-column">
+            <h3>CONTACTO</h3>
+            <p>streetx.com</p>
+            <p>+51 921 500 644</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 STREET X - TODOS LOS DERECHOS RESERVADOS</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+'''
+path="/mnt/data/index.html"
+Path(path).write_text(html,encoding="utf-8")
+print(path)
